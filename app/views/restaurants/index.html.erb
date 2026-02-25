@@ -1,0 +1,10 @@
+<% @restaurants.each do |restaurant| %>
+  <div>
+      <%= restaurant.name %>
+      <%= link_to "", restaurant_path(restaurant), class: "bi bi-info-square"%>
+  </div>
+<% end %>
+<%= link_to "Add New Restaurant",
+            new_restaurant_path,
+            class: "btn btn-primary mt-3" %>
+<br>
